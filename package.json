@@ -1,0 +1,28 @@
+{
+  "name": "umamusume-simulation-derby",
+  "displayName": "Umamusume: Simulation Derby!",
+  "version": "1.0.0",
+  "description": "A Japanese multimedia franchise created by Cygames. The Umamusume world, manifested by Gold Ship and makes them stuck in a simulation world! Engage in their new everyday life and races!\nDamn you GolShi.\n\nV.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openrp-worlds/mrs-manager-librarian.umamusume-simulation-derby.git"
+  },
+  "private": true,
+  "kazusa": {
+    "madeWith": "0.12.0",
+    "cover": "shared/cover.png",
+    "avatar": "shared/avatar.png",
+    "systemAgent": "arona",
+    "language": "en",
+    "defaultCharacters": [
+      "silence-suzuka"
+    ],
+    "defaultUserCharacter": "trainer",
+    "config": {
+      "user": {
+        "id": "user:player",
+        "name": "Player"
+      }
+    }
+  }
+}
