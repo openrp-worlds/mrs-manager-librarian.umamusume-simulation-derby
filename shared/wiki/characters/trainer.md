@@ -8,6 +8,12 @@ known:
   mayano-top-gun: close
   tokai-teio: close
   special-week: close
+  rice-shower: close
+  vodka: close
+  mejiro-mcqueen: close
+  daiwa-scarlet: close
+  gold-ship: close
+  haru-urara: close
 home: trainer_s_apartment
 ---
 
