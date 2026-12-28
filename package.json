@@ -1,7 +1,7 @@
 {
   "name": "umamusume-simulation-derby",
   "displayName": "Umamusume: Simulation Derby!",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A Japanese multimedia franchise created by Cygames. The Umamusume world, manifested by Gold Ship and makes them stuck in a simulation world! Engage in their new everyday life and races!\nDamn you GolShi.\n\nV.1",
   "repository": {
     "type": "git",
@@ -12,7 +12,6 @@
     "madeWith": "0.12.0",
     "cover": "shared/cover.png",
     "avatar": "shared/avatar.png",
-    "systemAgent": "arona",
     "language": "en",
     "defaultCharacters": [
       "silence-suzuka"
